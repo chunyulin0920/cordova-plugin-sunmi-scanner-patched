@@ -1,0 +1,1 @@
+# cordova-plugin-sunmi-scanner-patched
